@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NBH Traders</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <header class="navbar">
+        <div class="logo">NBH Traders</div>
+        <nav>
+            <ul id="nav-links">
+                <li><a href="#home" data-i18n="nav_home">Home</a></li>
+                <li><a href="#jewelry" data-i18n="nav_jewelry">Jewelry</a></li>
+                <li><a href="#cosmetics" data-i18n="nav_cosmetics">Cosmetics</a></li>
+                <li><a href="#perfumes" data-i18n="nav_perfumes">Perfumes</a></li>
+                <li><a href="#watches" data-i18n="nav_watches">Watches</a></li>
+                <li><a href="#bags" data-i18n="nav_bags">Bags</a></li>
+                <li><a href="#delivery" data-i18n="nav_delivery">Delivery</a></li>
+            </ul>
+        </nav>
+        <button id="lang-toggle" class="btn-lang">اردو</button>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 data-i18n="hero_title">Elegance Redefined</h1>
+            <p data-i18n="hero_subtitle">Discover premium jewelry, cosmetics, perfumes, watches, and exclusive shopping
+                bags.</p>
+            <a href="#jewelry" class="btn-primary" data-i18n="hero_btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Product Sections Container -->
+    <main id="products">
+        <section id="jewelry" class="category-section">
+            <h2 class="section-title" data-i18n="title_jewelry">Jewelry</h2>
+            <div class="grid" id="grid-jewelry"></div>
+        </section>
+
+        <section id="cosmetics" class="category-section bg-light">
+            <h2 class="section-title" data-i18n="title_cosmetics">Cosmetics</h2>
+            <div class="grid" id="grid-cosmetics"></div>
+        </section>
+
+        <section id="perfumes" class="category-section">
+            <h2 class="section-title" data-i18n="title_perfumes">Perfumes</h2>
+            <div class="grid" id="grid-perfumes"></div>
+        </section>
+
+        <section id="watches" class="category-section bg-light">
+            <h2 class="section-title" data-i18n="title_watches">Watches</h2>
+            <div class="grid" id="grid-watches"></div>
+        </section>
+
+        <section id="bags" class="category-section">
+            <h2 class="section-title" data-i18n="title_bags">Shopping Bags</h2>
+            <div class="grid" id="grid-bags"></div>
+        </section>
+
+        <section id="delivery" class="category-section delivery-section">
+            <h2 class="section-title" data-i18n="title_delivery">Home Delivery</h2>
+            <div class="delivery-content">
+                <div class="delivery-icon">🚚</div>
+                <p data-i18n="delivery_desc">Get your favorite products delivered right to your doorstep with our fast,
+                    safe, and reliable delivery service.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3 data-i18n="footer_title">NBH Traders</h3>
+                <p data-i18n="footer_text">Premium products for your lifestyle.</p>
+            </div>
+            <div class="footer-column">
+                <h3 data-i18n="footer_links_title">Quick Links</h3>
+                <ul>
+                    <li><a href="#home" data-i18n="nav_home">Home</a></li>
+                    <li><a href="#jewelry" data-i18n="nav_jewelry">Jewelry</a></li>
+                    <li><a href="#cosmetics" data-i18n="nav_cosmetics">Cosmetics</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3 data-i18n="footer_contact_title">Contact Us</h3>
+                <ul>
+                    <li data-i18n="footer_address">123 Market Street, City</li>
+                    <li data-i18n="footer_phone">+1 234 567 890</li>
+                    <li data-i18n="footer_email">info@nbhtraders.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 NBH Traders. <span data-i18n="footer_rights">All rights reserved.</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
